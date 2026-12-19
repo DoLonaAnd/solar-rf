@@ -1,0 +1,8 @@
+[{
+  "modid": "solarrf",
+  "name": "Solar RF",
+  "description": "昼間に発電するソーラーパネル（基本40 / 上級160 / 究極640 RF/t、雨天は半分）。隣接ブロックへForge EnergyとCoFH RFの両方で自動送電。右クリックで状態表示。出力と蓄電量は設定ファイルで変更可能。",
+  "version": "1.0.0",
+  "mcversion": "1.10.2",
+  "authorList": ["Claude"]
+}]
